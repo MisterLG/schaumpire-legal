@@ -9,7 +9,7 @@ Veröffentlicht über GitHub Pages: <https://misterlg.github.io/schaumpire-legal
 | `index.html` | Startseite, Marketing-URL |
 | `support.html` | Support-URL für den App Store |
 | `privacy.html` | Datenschutzerklärung |
-| `impressum.html` | Anbieterkennzeichnung (Anschrift im Impressum der Entwicklerseite) |
+| `impressum.html` | Anbieterkennzeichnung (mit Anschrift) |
 
 Stand: 25.12.2026. Werbung über Google AdMob mit UMP und ATT; Spielstand nur lokal, keine Konten, keine Analyse-Tools.
 Bei inhaltlichen Änderungen an der Datenschutzerklärung das Stand-Datum (DE + EN) mitziehen.
